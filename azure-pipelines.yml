@@ -1,0 +1,9 @@
+trigger: none
+pr:
+  branches:
+    include: ['*']
+  paths:
+    include:
+      - never-matches/*
+steps:
+- script: echo hi
